@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcards Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Term & Definition &rarr; Flashcards</h1>
+
+    <div class="input-row">
+      <div class="group">
+        <label for="termInput">Term</label>
+        <input type="text" id="termInput" placeholder="Example: Variable">
+      </div>
+
+      <div class="group">
+        <label for="definitionInput">Definition</label>
+        <textarea id="definitionInput" placeholder="Example: A container that stores a value."></textarea>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button class="save-btn" onclick="saveTerm()">Save Term</button>
+      <button class="secondary-btn" onclick="generateFlashcards()">Generate Flashcards</button>
+      <button class="secondary-btn" onclick="clearAll()">Clear All</button>
+    </div>
+
+    <p id="message">Tip: Click a flashcard to flip it.</p>
+
+    <div id="flashcardGrid" class="flashcard-grid"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
